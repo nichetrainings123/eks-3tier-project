@@ -79,7 +79,7 @@ unique secret per environment before exposing production data or handling real u
 From the repository root:
 
 ```powershell
-terraform -chdir=terraform init
+terraform -chdir=terraform init.
 terraform -chdir=terraform validate
 terraform -chdir=terraform plan
 terraform -chdir=terraform apply
